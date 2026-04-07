@@ -26,7 +26,7 @@ void draw_OBJmodel(const std::string& file, void(*procedure)(), size_t number_of
         }
     }
     glPushMatrix();
-
+    ///
     if (procedure != nullptr) procedure();
 
     glEnableClientState(GL_NORMAL_ARRAY);
